@@ -1,0 +1,29 @@
+services:
+  attacker:
+    build: .
+    container_name: arp-attacker
+    hostname: attacker
+    cap_add: [NET_RAW]
+    networks:
+      lab:
+        ipv4_address: 172.28.0.10
+    command: sleep infinity
+
+  victim:
+    build: .
+    container_name: arp-victim
+    hostname: victim
+    cap_add: [NET_RAW]
+    networks:
+      lab:
+        ipv4_address: 172.28.0.20
+    command: sleep infinity
+
+networks:
+  lab:
+    driver: bridge
+    name: br-lab
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+          gateway: 172.28.0.1

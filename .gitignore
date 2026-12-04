@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pcap
+.venv/
+venv/
+.env
+.DS_Store
+
+# Evidências geradas pelo script de coleta
+docs/evidencias/*_vitima_arp.txt
+docs/evidencias/*_host_arp.txt
+docs/evidencias/*_internet.txt
