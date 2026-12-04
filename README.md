@@ -57,4 +57,7 @@ docker-compose.yml      bridge isolada com atacante e vítima
 
 ## Licença
 
-Projeto acadêmico. Consulte o autor antes de reutilizar.
+Distribuído sob a licença [MIT](LICENSE). O uso é permitido, mas este projeto
+foi criado para fins **exclusivamente educacionais** e deve ser executado
+apenas em laboratórios isolados e sob sua responsabilidade. O aviso ético no
+topo deste README continua valendo.
